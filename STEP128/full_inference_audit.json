@@ -1,0 +1,17 @@
+{
+  "rows_each": 37115,
+  "clean_noise_predictions": 74230,
+  "seconds": 114.41677305100029,
+  "clean_probability_sha256": "73566c0f77e89b0f9968aec6c12f1c2cf8fd549ab133d84f90f3d2459f632a21",
+  "noise_probability_sha256": "3a2e47314c56497c358b336bfa7e1f268ae6daea12d8033a0ef77e7d22149c73",
+  "clean_label_sha256": "6b9a9a81d285779266a0d06b879acb572d1b4178e867efb7fa9798eba7e06319",
+  "noise_label_sha256": "119186fdcbb38d30f69fa42236d042ccafdca22803ca2a10be5b8065fbd587db",
+  "reverse_max_abs": 0.0,
+  "chunk7_max_abs": 5.882538900436884e-11,
+  "singleton_max_abs": 2.3578788921341243e-10,
+  "label_changes": {
+    "reverse": 0,
+    "chunk7": 0,
+    "singleton": 0
+  }
+}
